@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+/* RENK SİSTEMİ (SICAK TONLAR) */
+:root {
+  --background: #fffaf5;
+  --foreground: #1c1c1c;
+
+  --primary: #7c3aed; /* hafif modern vurgu */
+  --accent: #f59e0b;  /* yemek hissi (altın tonu) */
+}
+
+/* BODY */
+body {
+  background: linear-gradient(180deg, #fffaf5 0%, #fff 100%);
+  color: var(--foreground);
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* BAŞLIKLAR DAHA KARAKTERLİ */
+h1, h2, h3 {
+  letter-spacing: -0.02em;
+}
+
+/* SELECTION */
+::selection {
+  background: #f59e0b;
+  color: #fff;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #e5e5e5;
+  border-radius: 10px;
+}
+
+/* PREMIUM BUTON */
+.btn-premium {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+  color: white;
+  font-weight: 600;
+  border-radius: 14px;
+  padding: 12px 24px;
+  box-shadow: 0 8px 20px rgba(245, 158, 11, 0.25);
+}
+
+.btn-premium:hover {
+  transform: translateY(-2px) scale(1.03);
+}
+
+/* KART TASARIMI */
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 20px;
+  border: 1px solid #f1f1f1;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.04);
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+
+/* YUMUŞAK ANİMASYON */
+* {
+  transition: all 0.25s ease;
+}
+
+/* FADE */
+.fade-in {
+  animation: fadeIn 0.8s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
